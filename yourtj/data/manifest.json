@@ -1,0 +1,54 @@
+{
+  "generatedAt": "2026-12-21T02:43:32.288Z",
+  "sources": {
+    "courses": "https://f.yourtj.de/courses",
+    "courseApi": "https://f.yourtj.de/api/forum/courses",
+    "reviewApiPattern": "https://f.yourtj.de/api/forum/courses/{courseId}/reviews",
+    "wikiPage": "https://f.yourtj.de/wiki/%E8%80%81%E4%B9%8C%E9%BE%99%E8%8C%B6/%E8%AF%BE%E7%A8%8B/%E5%BF%85%E4%BF%AE%E8%AF%BE/all-courses",
+    "wikiTopicMarkdown": "https://f.yourtj.de/p/posts/95.md"
+  },
+  "counts": {
+    "courses": 14364,
+    "coursesWithReviews": 2287,
+    "reviewCountSumFromCatalog": 9293,
+    "reviewAssociations": 9293,
+    "uniqueReviews": 9293,
+    "duplicateAssociations": 0,
+    "coursesWithFetchedReviews": 2287,
+    "coursesWithDetails": 505,
+    "departments": 53,
+    "terms": 7,
+    "campuses": 3,
+    "imageUrls": 15,
+    "wikiParagraphs": 6342,
+    "wikiHeadings": 849,
+    "wikiTocEntries": 849,
+    "wikiCharacters": 438153
+  },
+  "files": {
+    "data/courses.json": "8918b9666b5857fda9b9abcb951bf311b3bb1a653ce694bf9fe7e7e526fa89ad",
+    "data/courses.csv": "966c4c6c4e5728e0c70075128464415a364906e900dfaf15abdb1e6894c4811b",
+    "data/catalog-meta.json": "d9869c76ba0c6a3494fff4b663e2230b4c22cff11553f5fc1d0a0132a0250fd4",
+    "data/reviews.json": "3e690a33ce57e49c94839f1a51dca4fdfb7eedd58cf50027600f890a008e7467",
+    "data/reviews.jsonl": "1972d3792619c7a06b4e21fce3af828f9dece190062cbce8b0d6e376913aa4be",
+    "data/review-associations.jsonl": "1dec1b0006218c01df61c525f4ef075052a6c27df026de527b09f4546ebbc76f",
+    "data/reviewed-courses.json": "9c0385ac7f5dd316a4a24cefcc9be5d6bedbc462c3ed0cea87a40fc5e41c00b3",
+    "data/course-details.jsonl": "00c1c2bd835a5d7c14a8aa8d327bfe69b8d0b2b3ace5aa656efd021c684167ca",
+    "data/image-urls.json": "258a45519d95e5f2dd3c2ed4a1c5a495e4a31eaf8f0f171a2a24eb30524fc8b8",
+    "data/wiki/required-all-courses.json": "ea6e115c7e0e3a3c3bf26c41d45550d914ad590c05fe4fbd522c6ed65c0b407a",
+    "data/wiki/required-all-courses.md": "07031bb6202c5a33d4f4aeedd32d15cba8d64db4f57baedc79d6f733bed8f73e",
+    "data/wiki/required-all-courses.html": "6d2963ecfeed259beab57753a7fe8c6889ebd1447da42c9f60bf25779b4c91cf",
+    "data/wiki/required-all-courses-page.html": "d734c92095afc9152f45578d7edfaeb7b6fa7aea12467d1d853cf806bae458ad",
+    "data/wiki/required-all-courses-forum.md": "187c8f45f0925673bbe008aef7972da51a60c9a469ea70b7121f6c6783b9d385",
+    "data/wiki/required-all-courses-source-payload.json": "dda2733084c62fdc528d13ba4e074639a93a181b130bf34c7fdff3d982221bea",
+    "data/wiki/required-all-courses-toc.json": "5d9cc9a64191383033d23ad779a0c4e434630bda8db6a8ace198d0e9301aa6cf",
+    "data/wiki/required-all-courses-paragraphs.jsonl": "3279809c3211b55b64b5a5d092e779042acdf9fdf18149a5d3be8fe754c06d16",
+    "data/wiki/required-all-courses-markdown-frontmatter.md": "a224126b0475f3e0bc14975a52074790a80fd05a19f7b87f0e371f5342aef311",
+    "data/image-map.json": "47f9e02493d88cef8aa1f131a46189a55a66f0a89ebf31cfdb377cb22b1e0410"
+  },
+  "warnings": {
+    "missingReviewFiles": [],
+    "fetchedReviewCountMismatches": []
+  },
+  "rightsNote": "内容来自 YourTJ Forum / YourTJ Wiki 的公开页面，版权归原作者及社区所有。公开部署前请确认授权、署名与隐私要求。"
+}

@@ -2,22 +2,3 @@ User-agent: *
 Allow: /
 
 Sitemap: https://sorangecc.github.io/sitemap-index.xml
-
-# Block Claude and Anthropic crawlers/agents (MITNC-1.0)
-User-agent: ClaudeBot
-Disallow: /
-
-User-agent: Claude-Web
-Disallow: /
-
-User-agent: Claude-User
-Disallow: /
-
-User-agent: Claude-SearchBot
-Disallow: /
-
-User-agent: anthropic-ai
-Disallow: /
-
-User-agent: Claude
-Disallow: /
